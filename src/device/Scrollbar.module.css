@@ -1,0 +1,14 @@
+.bar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  width: 12px;
+  overflow: hidden scroll;
+  scrollbar-width: thin;
+  scrollbar-color: #8a8480 transparent;
+}
+.bar > div {
+  width: 1px;
+}

@@ -1,0 +1,9 @@
+/* The site is laid out at its Figma width and scaled to the view with zoom. */
+.canvas {
+  --vh: calc(100vh / var(--zoom));
+  position: relative;
+  margin-inline: auto;
+}
+.canvas[data-variant='tablet'] {
+  --vh: var(--screen-height);
+}

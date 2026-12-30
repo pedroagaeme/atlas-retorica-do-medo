@@ -1,0 +1,1242 @@
+.n03Secao3PaginaInteiraDev {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.mapaAmericaLatinaEstadoDaAnimacaoT47s {
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.leituraSecao3 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  overflow: clip;
+  background-color: #1b1a19;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.texto {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 338px;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.box {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 24px;
+  line-height: normal;
+  word-break: break-word;
+  color: var(--color-paper,#f5f5f4);
+}
+
+.text {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 14px;
+  line-height: 23px;
+  word-break: break-word;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.image {
+  position: absolute;
+  inset: 0px;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.cardHungria {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.cabecalho {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+  overflow: clip;
+}
+
+.bandeira {
+  position: relative;
+  height: 16px;
+  width: 24px;
+  flex-shrink: 0;
+  overflow: clip;
+  border-radius: 2px;
+  border-style: solid;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--color-line,#d6d3d1);
+}
+
+.box40 {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  height: 5.533px;
+  width: 24px;
+  background-color: #cd2a3e;
+}
+
+.box41 {
+  background-color: #fff;
+  position: absolute;
+  top: 4.33px;
+  left: -1px;
+  height: 5.533px;
+  width: 24px;
+}
+
+.box42 {
+  position: absolute;
+  top: 9.67px;
+  left: -1px;
+  height: 5.533px;
+  width: 24px;
+  background-color: #436f4d;
+}
+
+.pais {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: clip;
+  line-height: normal;
+  word-break: break-word;
+  white-space: nowrap;
+}
+
+.text7 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 18px;
+  color: var(--color-ink,#1c1917);
+}
+
+.text8 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: var(--color-muted,#57534e);
+  font-style: normal;
+}
+
+.medoCriseCentral {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  font-style: normal;
+}
+
+.text9 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: normal;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: var(--color-muted,#57534e);
+}
+
+.text10 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: min-content;
+  min-width: 100%;
+  flex-shrink: 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--color-ink,#1c1917);
+}
+
+.inimigoFabricado {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  font-style: normal;
+}
+
+.esteticaPrincipal {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  font-style: normal;
+}
+
+.cardArgentina {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.bandeira2 {
+  position: relative;
+  height: 16px;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.cardElSalvador {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.cardBrasil {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.mapaArgentinaEstadoDaAnimacaoT19s {
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.leituraArgentina {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 44px;
+  overflow: clip;
+  background-color: #1b1a19;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.perfilMileiExpandido {
+  align-content: stretch;
+  box-shadow: 0px 8px 24px 0px #0000002e;
+  position: relative;
+  display: flex;
+  width: 370px;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: clip;
+  border-radius: 22.4px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.cabecalho2 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  overflow: clip;
+}
+
+.foto {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.identidade {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  line-height: 1.25;
+  word-break: break-word;
+  white-space: nowrap;
+}
+
+.box43 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 24px;
+  line-height: 30px;
+  color: var(--color-ink,#1c1917);
+  text-transform: uppercase;
+}
+
+.text11 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--color-muted,#57534e);
+  font-style: normal;
+}
+
+.bandeiraJavierMilei {
+  position: relative;
+  height: 16px;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.text12 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 12px;
+  line-height: 16px;
+  word-break: break-word;
+  color: var(--color-ink,#1c1917);
+  font-style: normal;
+}
+
+.graficoArgentina2023 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+}
+
+.text13 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  word-break: break-word;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.barras {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: clip;
+}
+
+.linha1 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  overflow: clip;
+}
+
+.rotulo {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: flex-start;
+  gap: 8px;
+  overflow: clip;
+  font-size: 12px;
+  word-break: break-word;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.text14 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  min-width: 1px;
+  flex: 1 0 0;
+  line-height: 1.4;
+}
+
+.text15 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.trilho {
+  position: relative;
+  height: 12px;
+  width: 100%;
+  flex-shrink: 0;
+  overflow: clip;
+  border-radius: 3px;
+  background-color: #3a3633;
+}
+
+.valor {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 12px;
+  width: 306px;
+  border-radius: 3px;
+  background-color: #fb923c;
+}
+
+.linha2 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  overflow: clip;
+}
+
+.valor2 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 12px;
+  width: 119.419px;
+  border-radius: 3px;
+  background-color: #fb923c;
+}
+
+.linha3 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  overflow: clip;
+}
+
+.valor3 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 12px;
+  width: 85.989px;
+  border-radius: 3px;
+  background-color: #fb923c;
+}
+
+.text16 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 14px;
+  word-break: break-word;
+  color: #a8a29e;
+  font-style: normal;
+}
+
+.graficoIntencaoDeVotoEntreArgentinosDe16 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+}
+
+.trilho2 {
+  position: relative;
+  height: 22px;
+  width: 100%;
+  flex-shrink: 0;
+  overflow: clip;
+  border-radius: 4px;
+  background-color: #3a3633;
+}
+
+.valor4 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 22px;
+  width: 186.66px;
+  border-radius: 4px;
+  background-color: #fb923c;
+}
+
+.legenda {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: clip;
+  font-size: 12px;
+  line-height: 17px;
+  word-break: break-word;
+  font-style: normal;
+}
+
+.text17 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  min-width: 1px;
+  flex: 1 0 0;
+  color: var(--color-paper,#f5f5f4);
+}
+
+.text18 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  min-width: 1px;
+  flex: 1 0 0;
+  text-align: right;
+  color: #a8a29e;
+}
+
+.mapaElSalvadorEstadoDaAnimacaoT404s {
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.leituraElSalvador {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 44px;
+  overflow: clip;
+  background-color: #1b1a19;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.perfilBukeleExpandido {
+  align-content: stretch;
+  box-shadow: 0px 8px 24px 0px #0000002e;
+  position: relative;
+  display: flex;
+  width: 370px;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: clip;
+  border-radius: 22.4px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.bandeiraNayibBukele {
+  position: relative;
+  height: 16px;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.graficoReeleicaoDeBukeleFev2024 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+}
+
+.valor5 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 22px;
+  width: 259.029px;
+  border-radius: 4px;
+  background-color: #fb923c;
+}
+
+.graficoHomicidiosPor100MilHabitantes {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+}
+
+.colunas {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: flex-end;
+  gap: 24px;
+  overflow: clip;
+}
+
+.coluna1 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  overflow: clip;
+}
+
+.text19 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 22px;
+  line-height: normal;
+  word-break: break-word;
+  white-space: nowrap;
+  color: var(--color-paper,#f5f5f4);
+}
+
+.area {
+  position: relative;
+  height: 120px;
+  width: 100%;
+  flex-shrink: 0;
+  overflow: clip;
+}
+
+/* same width for both years: only the height is the value (in Figma the bars are shifted) */
+.valor6 {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: min(100%, 96px);
+  border-radius: 4px 4px 0 0;
+  background-color: #a8a29e;
+}
+
+.text20 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  width: min-content;
+  min-width: 100%;
+  flex-shrink: 0;
+  font-size: 12px;
+  line-height: 17px;
+  word-break: break-word;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.text21 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: min-content;
+  min-width: 100%;
+  flex-shrink: 0;
+  font-size: 11px;
+  line-height: 15px;
+  word-break: break-word;
+  color: #a8a29e;
+  font-style: normal;
+}
+
+.coluna2 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  overflow: clip;
+}
+
+.area2 {
+  position: relative;
+  height: 4px;
+  width: 100%;
+  flex-shrink: 0;
+  overflow: clip;
+}
+
+/* same width for both years: only the height is the value (in Figma the bars are shifted) */
+.valor7 {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: min(100%, 96px);
+  border-radius: 4px 4px 0 0;
+  background-color: #fb923c;
+}
+
+.graficoORegimeDeExcecaoEmNumeros {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+  word-break: break-word;
+}
+
+.text22 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.numeros {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+}
+
+.numero1 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  overflow: clip;
+}
+
+.text23 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 22px;
+  line-height: normal;
+  white-space: nowrap;
+  color: #fb923c;
+}
+
+.text24 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: min-content;
+  min-width: 100%;
+  flex-shrink: 0;
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--color-paper,#f5f5f4);
+  font-style: normal;
+}
+
+.numero2 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  overflow: clip;
+}
+
+.numero3 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  min-width: 1px;
+  flex: 1 0 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  overflow: clip;
+}
+
+.text25 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: 14px;
+  color: #a8a29e;
+  font-style: normal;
+}
+
+.boxDeContrasteElSalvador {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.text26 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 10px;
+  line-height: normal;
+  letter-spacing: 0.06em;
+  word-break: break-word;
+  white-space: nowrap;
+  color: var(--color-muted,#57534e);
+  font-style: normal;
+}
+
+.numero24 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  color: var(--color-ink,#1c1917);
+}
+
+.text27 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 40px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.text28 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  position: relative;
+  width: min-content;
+  min-width: 100%;
+  flex-shrink: 0;
+  font-size: 12px;
+  line-height: 17px;
+  font-style: normal;
+}
+
+.vs {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  overflow: clip;
+}
+
+.box46 {
+  position: relative;
+  height: 1px;
+  min-width: 1px;
+  flex: 1 0 0;
+  background-color: var(--color-line,#d6d3d1);
+}
+
+.text29 {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 12px;
+  line-height: normal;
+  word-break: break-word;
+  white-space: nowrap;
+  color: var(--color-muted,#57534e);
+  font-style: normal;
+}
+
+.numero87Mil {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  color: var(--color-ink,#1c1917);
+}
+
+.numero367 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  overflow: clip;
+  word-break: break-word;
+  color: var(--color-ink,#1c1917);
+}
+
+.mapaEstadosUnidosEstadoDaAnimacaoT5995s {
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.leituraEstadosUnidos {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 44px;
+  overflow: clip;
+  background-color: #1b1a19;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+.perfilTrumpExpandido {
+  align-content: stretch;
+  box-shadow: 0px 8px 24px 0px #0000002e;
+  position: relative;
+  display: flex;
+  width: 370px;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: clip;
+  border-radius: 22.4px;
+  background-color: var(--color-bone,#fafaf9);
+  padding: 16px;
+}
+
+.bandeiraDonaldTrump {
+  position: relative;
+  height: 16px;
+  width: 24px;
+  flex-shrink: 0;
+  overflow: clip;
+  border-radius: 2px;
+  border-style: solid;
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--color-line,#d6d3d1);
+}
+
+.box47 {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+  background-color: #b22234;
+}
+
+.box48 {
+  background-color: #fff;
+  position: absolute;
+  top: 1.29px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+}
+
+.box49 {
+  position: absolute;
+  top: 3.57px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+  background-color: #b22234;
+}
+
+.box50 {
+  background-color: #fff;
+  position: absolute;
+  top: 5.86px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+}
+
+.box51 {
+  position: absolute;
+  top: 8.14px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+  background-color: #b22234;
+}
+
+.box52 {
+  background-color: #fff;
+  position: absolute;
+  top: 10.43px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+}
+
+.box53 {
+  position: absolute;
+  top: 12.71px;
+  left: -1px;
+  height: 2.486px;
+  width: 24px;
+  background-color: #b22234;
+}
+
+.box54 {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  height: 8.615px;
+  width: 10px;
+  background-color: #3c3b6e;
+}
+
+.graficoO47PresidenteEmNumeros {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  overflow: clip;
+  border-radius: 16px;
+  background-color: #24211f;
+  padding: 16px;
+}
+
+.valor8 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 22px;
+  width: 198.9px;
+  border-radius: 4px;
+  background-color: #fb923c;
+}
+
+.numeros2 {
+  align-content: stretch;
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-shrink: 0;
+  align-items: flex-start;
+  gap: 10px;
+  overflow: clip;
+  word-break: break-word;
+}
+
+.text30 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-weight: 700;
+  position: relative;
+  flex-shrink: 0;
+  font-size: 28px;
+  line-height: normal;
+  white-space: nowrap;
+  color: #fb923c;
+}
+

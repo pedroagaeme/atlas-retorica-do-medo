@@ -1,0 +1,128 @@
+.screen {
+  position: relative;
+  height: var(--vh);
+  overflow: hidden;
+}
+.stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 402px;
+  height: 874px;
+  margin: -437px 0 0 -201px;
+  scale: var(--fit);
+}
+.stage > * {
+  background: none;
+}
+.stage [data-layer='noticias-salto'] {
+  background: var(--color-paper);
+}
+
+/* The real Section 1, at the scale of the phone screen */
+.article {
+  flex-shrink: 0;
+  width: 402px;
+  height: 874px;
+  overflow: hidden;
+  transform: scale(calc(224 / 402));
+  transform-origin: 0 0;
+}
+
+/* Tablet: the social app in landscape. The posts are the ones drawn for the phone, larger. */
+.tablet,
+.social,
+.jump {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.social {
+  display: grid;
+  grid-template-columns: 1fr 493px 1fr;
+  background: var(--color-paper);
+}
+.column {
+  position: relative;
+  overflow: hidden;
+  border-inline: 1px solid var(--color-line);
+}
+.column > * {
+  zoom: 2.2;
+  height: 100%;
+}
+.column [data-layer='feed'] {
+  top: 0;
+}
+/* bars of the phone app: here they are the column on the left */
+.column > * > :not([data-layer='feed']) {
+  display: none;
+}
+.rail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 26px;
+  padding: 28px 40px;
+}
+.rail b {
+  margin-bottom: 14px;
+  font: 700 32px/1.2 var(--font-display);
+}
+.rail i {
+  width: 150px;
+  height: 26px;
+  border-radius: 8px;
+  background: linear-gradient(var(--color-soft) 0 0) 0 / 26px no-repeat, linear-gradient(var(--color-line) 0 0) 100% 50% / 108px 8px no-repeat;
+}
+.rail i:first-of-type {
+  background: linear-gradient(var(--color-ink) 0 0) 0 / 26px no-repeat, linear-gradient(var(--color-ink) 0 0) 100% 50% / 108px 8px no-repeat;
+}
+.aside {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+  padding: 28px 40px;
+}
+.aside i {
+  height: 120px;
+  border-radius: 16px;
+  background: var(--color-grid);
+}
+.jump {
+  background: var(--color-bone);
+  opacity: 0;
+}
+
+/* Tablet, reduced motion: just the title */
+.still {
+  display: grid;
+  height: 100%;
+  place-content: center;
+  gap: 20px;
+  font: 400 16px/1.5 var(--font-mono);
+  text-align: center;
+}
+.still p {
+  font: 700 84px/1.22 var(--font-display);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+.still span {
+  display: inline-block;
+  padding-inline: 0.2em;
+  background: var(--color-accent);
+  color: var(--color-paper);
+}
+
+/* line between the status bar and the app; part of the app, so that it leaves with it */
+.social::before {
+  content: '';
+  position: absolute;
+  top: 1px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  height: 1px;
+  background: var(--color-line);
+}

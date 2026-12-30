@@ -1,0 +1,125 @@
+.card {
+  width: 760px;
+  margin-inline: auto;
+  overflow: clip;
+  overflow-anchor: none;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: var(--color-paper);
+}
+.kicker {
+  padding: 16px 24px 10px;
+  color: var(--color-muted);
+  font: 700 10px/1.4 var(--font-mono);
+  letter-spacing: 0.06em;
+}
+.item {
+  border-top: 1px solid var(--color-line);
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-right: 24px;
+}
+.title {
+  flex: 1;
+}
+.title button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 16px 0 16px 24px;
+  font: 700 14px/20px var(--font-mono);
+  text-align: left;
+}
+.title button:hover {
+  color: var(--color-accent-ink);
+}
+.chevron {
+  color: var(--color-muted);
+  font-size: 18px;
+  transition: rotate 0.3s var(--ease-soft);
+}
+.item[data-open] .chevron {
+  color: var(--color-accent);
+  rotate: 90deg;
+}
+.state {
+  color: var(--color-muted);
+  font: 700 10px/1.4 var(--font-mono);
+  letter-spacing: 0.06em;
+}
+/* both words are always there, one over the other, so that nothing moves when they change */
+.state {
+  display: grid;
+  justify-items: end;
+  transition: color 0.4s;
+}
+.state i {
+  grid-area: 1 / 1;
+  font-style: normal;
+  opacity: 0;
+  translate: 0 4px;
+  transition:
+    opacity 0.25s ease-in-out,
+    translate 0.4s var(--ease-soft);
+}
+.state i[data-shown] {
+  opacity: 1;
+  translate: 0 0;
+  transition-delay: 0.15s;
+}
+.item[data-open] .state {
+  color: var(--color-ink);
+}
+/* open or closed at once; what one sees of the opening is unfold() in Accordion.tsx */
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 0fr;
+  background: var(--color-bone);
+}
+.item[data-open] .panel {
+  grid-template-rows: 1fr;
+}
+.content {
+  min-height: 0;
+  overflow: clip;
+}
+.item[data-open] .content {
+  border-top: 1px solid var(--color-line);
+}
+/* the detail screens of Figma, without their own bars */
+.content [data-layer='conteudo'] {
+  width: 100%;
+  padding: 28px 24px 40px 48px;
+}
+.content :is([data-layer^='tela-'], [data-layer='coluna']) {
+  width: 100%;
+  background: none;
+}
+
+/* Phone: no room for the words next to the switch, which says the same */
+[data-variant='mobile'] .card {
+  width: 100%;
+  flex-shrink: 0;
+}
+[data-variant='mobile'] .kicker {
+  padding-inline: 16px;
+}
+[data-variant='mobile'] .state {
+  display: none;
+}
+[data-variant='mobile'] .row {
+  gap: 12px;
+  padding-right: 16px;
+}
+[data-variant='mobile'] .title button {
+  gap: 10px;
+  padding-left: 16px;
+}
+[data-variant='mobile'] .content [data-layer='conteudo'] {
+  padding: 24px 16px 32px;
+}

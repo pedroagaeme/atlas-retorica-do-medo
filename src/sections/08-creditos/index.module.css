@@ -1,0 +1,19 @@
+.screen {
+  /* the title is in view as soon as the display has gone dark */
+  min-height: max(var(--vh), 1109px);
+  padding: calc(var(--vh) * 0.3) 24px 100px;
+  background-color: #000;
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px), linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 40px 40px;
+  --grid: #2d0f02;
+}
+.column {
+  margin-inline: auto;
+}
+[data-variant='tablet'] .screen {
+  padding-top: calc(var(--vh) * 0.3);
+}
+[data-variant='tablet'] .column {
+  width: 560px;
+}

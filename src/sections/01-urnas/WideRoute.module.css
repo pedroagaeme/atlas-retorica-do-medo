@@ -1,0 +1,51 @@
+.map {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: clip;
+  border-radius: 12px;
+  background: var(--color-paper);
+}
+.map > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.stop {
+  width: 0;
+  height: 0;
+}
+.dot {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--color-bone);
+  border-radius: 50%;
+  background: var(--color-ink);
+}
+.dot[data-layer='ponto-miami'] {
+  top: -7px;
+  left: -7px;
+  width: 14px;
+  height: 14px;
+  background: var(--color-accent);
+}
+.label {
+  position: absolute;
+  top: -11px;
+  left: 11px;
+  padding: 3px 7px;
+  border: 1px solid var(--color-line);
+  border-radius: 100px;
+  background: var(--color-bone);
+  font: 700 11px/14px var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.label[data-side='left'] {
+  right: 11px;
+  left: auto;
+}

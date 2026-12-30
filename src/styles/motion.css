@@ -1,0 +1,176 @@
+/*
+ * Entrance motion, from the “(rolagem)” timelines in Figma.
+ * Everything is scoped to html.motion, which main.tsx sets only when the
+ * reader has not asked for reduced motion: without it (or without JS state)
+ * every element simply sits in its final position.
+ * lib/useReveal.ts sets data-in when an element enters the viewport and --i
+ * with its position among animated siblings, used for the stagger.
+ */
+.motion [data-anim] {
+  --t: calc(var(--i, 0) * 0.14s);
+}
+
+.motion [data-anim='reveal'] {
+  transition:
+    opacity 0.5s ease-in-out,
+    translate 0.7s var(--ease-soft);
+}
+.motion [data-anim='reveal']:not([data-in]) {
+  opacity: 0;
+  translate: 0 24px;
+}
+
+.motion [data-anim='item'] {
+  transition:
+    opacity 0.7s ease-in-out calc(0.35s + var(--t)),
+    translate 0.8s var(--ease-soft) calc(0.35s + var(--t));
+}
+.motion [data-anim='item']:not([data-in]) {
+  opacity: 0;
+  translate: 0 10px;
+}
+
+.motion [data-anim='grow'],
+.motion [data-anim='rise'] {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.95s var(--ease-bar) calc(0.2s + var(--t));
+}
+.motion [data-anim='grow']:not([data-in]) {
+  clip-path: inset(0 100% 0 0);
+}
+.motion [data-anim='rise']:not([data-in]) {
+  clip-path: inset(100% 0 0 0);
+}
+
+.motion [data-anim='dots'] > * {
+  transition: opacity 0.6s ease-in-out calc(0.3s + var(--i, 0) * 0.03s);
+}
+.motion [data-anim='dots']:not([data-in]) > * {
+  opacity: 0;
+}
+
+.motion [data-anim='pop'] {
+  transition:
+    opacity 0.3s ease-in-out calc(var(--i, 0) * 0.06s),
+    scale 0.4s var(--ease-out) calc(var(--i, 0) * 0.06s);
+}
+.motion [data-anim='pop']:not([data-in]) {
+  opacity: 0;
+  scale: 0.9;
+}
+
+/* copies shown behind the screens do not animate */
+[inert][data-behind] [data-anim] {
+  opacity: 1 !important;
+  translate: none !important;
+}
+
+/*
+ * Section 6: scan line, target mark, then the sheet with the text slides up.
+ * These run on the scroll: Pinned keeps the screen still for a moment and moves
+ * --q from 0 to 1, which places the paused animations.
+ */
+.motion [data-hold] :is([data-anim='mark'], [data-anim='sheet'], [data-anim='fade']),
+.motion [data-hold] [data-layer='midia']::after {
+  animation: 1s linear calc(var(--q, 0) * -1s) both paused;
+}
+.motion [data-hold] [data-anim='mark'] {
+  animation-name: hold-mark;
+}
+.motion [data-hold] [data-anim='sheet'] {
+  animation-name: hold-sheet;
+}
+.motion [data-hold] [data-anim='fade'] {
+  animation-name: hold-fade;
+}
+.motion [data-hold] [data-layer='midia']::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: #fb923c;
+  box-shadow: 0 0 18px 4px rgb(251 146 60 / 45%);
+  animation-name: hold-scan;
+}
+.motion [data-layer='midia'] {
+  --scan: 690px;
+}
+.motion [data-variant='tablet'] [data-layer='midia'] {
+  --scan: 516px;
+}
+@keyframes hold-scan {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  5%,
+  40% {
+    opacity: 1;
+  }
+  45%,
+  100% {
+    opacity: 0;
+    translate: 0 var(--scan);
+  }
+}
+@keyframes hold-mark {
+  0%,
+  38% {
+    opacity: 0;
+    scale: 1.12;
+    animation-timing-function: var(--ease-out);
+  }
+  52%,
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes hold-sheet {
+  0%,
+  45% {
+    opacity: 0;
+    translate: 0 70%;
+    animation-timing-function: var(--ease-soft);
+  }
+  55% {
+    opacity: 1;
+  }
+  85%,
+  100% {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes hold-fade {
+  0%,
+  72% {
+    opacity: 0;
+  }
+  92%,
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Section 4: the light card comes out from under the dark one above it */
+[data-layer='frente']:has(+ [data-anim='flip']) {
+  z-index: 1;
+}
+.motion [data-anim='flip'] {
+  transition:
+    opacity 0.35s ease-out 0.9s,
+    translate 1.1s var(--ease-spring) 0.9s;
+}
+.motion [data-anim='flip']:not([data-in]) {
+  opacity: 0;
+  translate: 0 calc(-100% - 12px);
+}
+
+/* The opening starts empty; its animations take over from here (sections/00-abertura) */
+.motion [data-opening='headline'] > *,
+.motion [data-opening='device'],
+.motion [data-layer='manchete'] > *,
+.motion [data-layer='celular'] {
+  opacity: 0;
+}

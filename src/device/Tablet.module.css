@@ -1,0 +1,90 @@
+.desk {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-ink);
+}
+.paper {
+  position: absolute;
+  inset: 0;
+}
+.headline {
+  position: absolute;
+  top: 5.5vh;
+  left: 0;
+  right: 0;
+  display: grid;
+  justify-items: center;
+  gap: 1.6vh;
+  text-align: center;
+}
+.title {
+  /* Display/Hero Desktop, on one line */
+  font: 700 min(7.4vw, 13vh) / 1.22 var(--font-display);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.title span {
+  display: inline-block;
+  padding-inline: 0.2em;
+  background: var(--color-accent);
+  color: var(--color-paper);
+}
+.sub {
+  font: 400 min(1.3vw, 19px) / 1.5 var(--font-mono);
+}
+
+.device {
+  position: relative;
+  border-radius: calc(40px * var(--zoom));
+  background: #0c0a09;
+  box-shadow: 0 18px 60px rgb(0 0 0 / 35%);
+}
+.device[data-real] {
+  border-radius: 0;
+}
+.glass {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: calc(18px * var(--zoom));
+  /* same colour as the status bar, so that no seam shows between it and the app */
+  background: var(--color-paper);
+}
+[data-real] .glass {
+  border-radius: 0;
+}
+.status {
+  zoom: var(--zoom);
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  /* one pixel over the app below, for the same reason */
+  height: 36px;
+  margin-bottom: -1px;
+  padding: 10px 28px 7px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font: 400 13px/1 var(--font-mono);
+}
+.status svg {
+  margin-left: auto;
+}
+.scroller {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  outline: none;
+  overscroll-behavior: contain;
+}
+/* its scrollbar is at the edge of the window instead (Scrollbar.tsx) */
+.scroller[data-framed] {
+  scrollbar-width: none;
+}

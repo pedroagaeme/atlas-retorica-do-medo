@@ -1,0 +1,188 @@
+.story {
+  position: relative;
+}
+.pinned {
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  /* edge to edge, also when the page itself has stopped growing */
+  --bleed: var(--vw);
+  width: var(--bleed);
+  height: var(--vh);
+  margin-left: calc((100% - var(--bleed)) / 2);
+}
+.content {
+  position: relative;
+  z-index: 1;
+  margin-top: calc(-1 * var(--vh));
+  pointer-events: none;
+}
+.content > * {
+  pointer-events: auto;
+}
+
+/* Phone: open map between the texts */
+.content [data-map-stop] {
+  height: calc(2.8 * var(--vh)) !important;
+  pointer-events: none;
+}
+
+/* Search field that names the current place. It takes no room in the flow. */
+.bar {
+  position: sticky;
+  top: 10px;
+  z-index: 3;
+  width: 370px;
+  height: 48px;
+  margin: 0 16px;
+  /* sits on top of the pinned map */
+  margin-top: calc(-1 * var(--vh) + 10px);
+  margin-bottom: calc(var(--vh) - 58px);
+  border: 1px solid var(--color-line);
+  border-radius: 100px;
+  background: var(--color-bone);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 8%);
+}
+.brand {
+  position: absolute;
+  top: 8.5px;
+  left: 15px;
+  color: var(--color-ink);
+  font: 700 21px/1.4 var(--font-display);
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+.where {
+  position: absolute;
+  top: 15px;
+  left: 81px;
+  color: var(--color-ink);
+  font: 400 12px/1.33 var(--font-mono);
+}
+.where[data-world] {
+  color: var(--color-muted);
+}
+
+/* Phone: the profile card stays in reach while its text is read */
+.story[data-variant='mobile'] [data-layer^='perfil-'][data-layer$='-expandido'] {
+  position: sticky;
+  top: 70px;
+  z-index: 2;
+}
+/* Phone: the map shows at the top of a text, through a gradient. The text starts below it,
+   where the ground is solid. On wider windows it reaches the edges too. */
+.story[data-variant='mobile'] [data-layer^='leitura'] {
+  isolation: isolate;
+  overflow: visible;
+  padding-top: calc(0.34 * var(--vh));
+  background: none;
+}
+.story[data-variant='mobile'] [data-layer^='leitura']::after {
+  content: '';
+  position: absolute;
+  inset: 0 calc((100% - var(--vw)) / 2);
+  z-index: -1;
+  background: linear-gradient(
+    rgb(27 26 25 / 0.0%) calc(0.0000 * var(--vh)),
+    rgb(27 26 25 / 1.1%) calc(0.0213 * var(--vh)),
+    rgb(27 26 25 / 4.3%) calc(0.0425 * var(--vh)),
+    rgb(27 26 25 / 9.2%) calc(0.0638 * var(--vh)),
+    rgb(27 26 25 / 15.6%) calc(0.0850 * var(--vh)),
+    rgb(27 26 25 / 23.2%) calc(0.1063 * var(--vh)),
+    rgb(27 26 25 / 31.6%) calc(0.1275 * var(--vh)),
+    rgb(27 26 25 / 40.7%) calc(0.1488 * var(--vh)),
+    rgb(27 26 25 / 50.0%) calc(0.1700 * var(--vh)),
+    rgb(27 26 25 / 59.3%) calc(0.1913 * var(--vh)),
+    rgb(27 26 25 / 68.4%) calc(0.2125 * var(--vh)),
+    rgb(27 26 25 / 76.8%) calc(0.2338 * var(--vh)),
+    rgb(27 26 25 / 84.4%) calc(0.2550 * var(--vh)),
+    rgb(27 26 25 / 90.8%) calc(0.2762 * var(--vh)),
+    rgb(27 26 25 / 95.7%) calc(0.2975 * var(--vh)),
+    rgb(27 26 25 / 98.9%) calc(0.3188 * var(--vh)),
+    rgb(27 26 25 / 100.0%) calc(0.3400 * var(--vh))
+  );
+}
+/* what goes up under the search field fades out before it gets there. Unseen at first: it lies on solid ground */
+.story[data-variant='mobile'] [data-layer^='leitura']::before {
+  content: '';
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  flex-shrink: 0;
+  width: 100%;
+  height: 124px;
+  margin: 0;
+  background: linear-gradient(var(--color-reading) 62px, rgb(27 26 25 / 74%) 84px, rgb(27 26 25 / 30%) 104px, rgb(27 26 25 / 0%));
+}
+/* with a profile card, below the card. The card itself lies over it */
+.story[data-variant='mobile'] [data-layer^='leitura']:has(> [data-layer^='perfil-'])::before {
+  height: 250px;
+  margin-bottom: -224px;
+  background: linear-gradient(var(--color-reading) 190px, rgb(27 26 25 / 74%) 210px, rgb(27 26 25 / 30%) 232px, rgb(27 26 25 / 0%));
+}
+
+/* Tablet: the text starts below the app bar */
+.story[data-variant='tablet'] .content {
+  margin-top: calc(57px - var(--vh));
+}
+
+/* Tablet: app bar across the top, text on a dark shade to the right */
+.story[data-variant='tablet'] .bar {
+  top: 0;
+  width: 100%;
+  height: 57px;
+  margin: calc(-1 * var(--vh)) 0 calc(var(--vh) - 57px);
+  border: 0;
+  border-radius: 0;
+  background: #0f0e0d;
+  box-shadow: 0 0 0 100vmax #0f0e0d;
+  clip-path: inset(0 -100vmax);
+}
+.story[data-variant='tablet'] .brand {
+  top: 12px;
+  left: 28px;
+  color: var(--color-paper);
+  font: 700 20px/1.5 var(--font-display);
+  letter-spacing: 0;
+}
+.story[data-variant='tablet'] .where {
+  top: 10px;
+  left: 90px;
+  width: 420px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #24211f;
+  color: var(--color-soft);
+  font: 700 12px/1.48 var(--font-mono);
+}
+.shade {
+  position: absolute;
+  /* from open map to the solid reading colour; the text starts where it ends */
+  inset: 0 calc(50% - 90px) 0 calc(50% - 400px);
+  background: linear-gradient(
+    90deg,
+    rgb(27 26 25 / 0.0%) 0.00%,
+    rgb(27 26 25 / 0.2%) 6.25%,
+    rgb(27 26 25 / 1.6%) 12.50%,
+    rgb(27 26 25 / 4.9%) 18.75%,
+    rgb(27 26 25 / 10.4%) 25.00%,
+    rgb(27 26 25 / 18.0%) 31.25%,
+    rgb(27 26 25 / 27.5%) 37.50%,
+    rgb(27 26 25 / 38.4%) 43.75%,
+    rgb(27 26 25 / 50.0%) 50.00%,
+    rgb(27 26 25 / 61.6%) 56.25%,
+    rgb(27 26 25 / 72.5%) 62.50%,
+    rgb(27 26 25 / 82.0%) 68.75%,
+    rgb(27 26 25 / 89.6%) 75.00%,
+    rgb(27 26 25 / 95.1%) 81.25%,
+    rgb(27 26 25 / 98.4%) 87.50%,
+    rgb(27 26 25 / 99.8%) 93.75%,
+    rgb(27 26 25 / 100.0%) 100.00%
+  );
+}
+.shade::after {
+  content: '';
+  position: absolute;
+  inset: 0 -100vmax 0 100%;
+  background: var(--color-reading);
+}

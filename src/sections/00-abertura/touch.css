@@ -1,0 +1,12 @@
+/* Tap on the news icon. Drawn here: in Figma both layers are plain ellipses. */
+[data-layer='toque'],
+[data-layer='toque-onda'] {
+  border-radius: 50%;
+  opacity: 0;
+}
+[data-layer='toque'] {
+  background: var(--color-bone);
+}
+[data-layer='toque-onda'] {
+  border: 1.5px solid var(--color-bone);
+}

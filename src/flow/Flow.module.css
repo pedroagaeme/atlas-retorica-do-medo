@@ -1,0 +1,64 @@
+.flow {
+  position: relative;
+  isolation: isolate;
+}
+/* Home screen seen between screens. Takes no room. */
+.behind {
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  width: var(--vw);
+  height: var(--vh);
+  margin: 0 calc((100% - var(--vw)) / 2) calc(-1 * var(--vh));
+  overflow: hidden;
+  background: var(--color-ink-0);
+  visibility: hidden;
+}
+.behind > * {
+  position: absolute;
+  inset: 0;
+}
+.shade {
+  background: var(--color-ink-0);
+  pointer-events: none;
+}
+
+/*
+ * A screen. outer is as long as the content plus the scroll spent coming in
+ * and going out; hold keeps the first view in place while it comes in, body
+ * the last one while it goes out; card is what moves.
+ */
+.outer {
+  position: relative;
+  z-index: 1;
+  margin-top: calc(-1 * (var(--in) + var(--overlap)));
+  pointer-events: none;
+}
+.hold {
+  position: sticky;
+  top: 0;
+}
+.body {
+  position: sticky;
+  top: calc(var(--vh) - var(--h, 100000px));
+}
+/* room for the two holds */
+.in {
+  height: var(--in);
+}
+.out {
+  height: var(--out);
+}
+.card {
+  position: relative;
+  min-height: var(--vh);
+  background: var(--bg);
+  /* edge to edge where the phone layout is narrower than the window */
+  box-shadow: 0 0 0 100vmax var(--bg);
+  clip-path: inset(0 -100vmax);
+  pointer-events: auto;
+}
+.card[data-moving] {
+  will-change: transform;
+  pointer-events: none;
+}

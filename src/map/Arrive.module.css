@@ -1,0 +1,44 @@
+/* inside a flex column in Section 3 */
+.arrive {
+  width: 100%;
+  flex-shrink: 0;
+}
+/* .motion: html class, absent with reduced motion; the texts and the map then simply follow each other */
+:global(.motion) .arrive {
+  margin-top: calc(-0.8 * var(--vh));
+  /* once gone, it scrolls away unseen over the next stretch of map */
+  margin-bottom: calc(-1 * var(--vh));
+}
+:global(.motion) .arrive[data-last] {
+  margin-bottom: 0;
+}
+/* how long it holds still, at the start and at the end */
+:global(.motion) .held::after,
+:global(.motion) .arrive:not([data-last])::after {
+  content: '';
+  display: block;
+  height: calc(0.5 * var(--vh));
+}
+:global(.motion) .arrive:not([data-last])::after {
+  height: calc(0.6 * var(--vh));
+}
+:global(.motion) .arrive:not([data-last]) > .held {
+  position: sticky;
+  top: calc(var(--vh) - var(--h));
+}
+:global(.motion) .text {
+  position: sticky;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+:global(.motion) .arrive[data-shown] .text {
+  opacity: 1;
+}
+:global(.motion) .arrive:not([data-shown]) .text {
+  pointer-events: none;
+}
+/* the last lines are well inside the view when it holds still */
+:global(.motion) .arrive:not([data-last]) [data-layer^='leitura'] {
+  padding-bottom: calc(0.3 * var(--vh)) !important;
+}

@@ -1,0 +1,24 @@
+/* Design tokens from the Figma file “Atlas da retórica do medo — Design System”. */
+:root {
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  --color-ink-0: #0a0a0a;
+  --color-ink: #1c1917;
+  --color-muted: #57534e;
+  --color-soft: #a8a29e;
+  --color-line: #d6d3d1;
+  --color-grid: #e7e5e4;
+  --color-paper: #f5f5f4;
+  --color-bone: #fafaf9;
+  --color-accent: #ea580c;
+  --color-accent-ink: #c2410c;
+  --color-accent-deep: #4d210b;
+  --color-karaoke: #ff00e5;
+  --color-reading: #1b1a19;
+
+  --ease-spring: linear(0, 0.04, 0.139, 0.267, 0.405, 0.538, 0.659, 0.762, 0.847, 0.912, 0.961, 0.996, 1.018, 1.031, 1.037, 1.038, 1.036, 1.032, 1.027, 1.022, 1.017, 1.012, 1.008, 1.005, 1.003, 1.001, 1, 0.999, 0.999, 0.999, 1);
+  --ease-out: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-soft: cubic-bezier(0.45, 0, 0.2, 1);
+  --ease-bar: cubic-bezier(0.2, 0, 0.1, 1);
+}

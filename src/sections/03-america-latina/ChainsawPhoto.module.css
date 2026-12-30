@@ -1,0 +1,13 @@
+.photo {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  flex-shrink: 0;
+  color: #d6d4d1;
+  font: 400 12px/17px var(--font-mono);
+}
+.photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}

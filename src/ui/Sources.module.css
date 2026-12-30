@@ -1,0 +1,54 @@
+.sources {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  background: var(--color-paper);
+  font: 400 12px/19px var(--font-mono);
+}
+.sources summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+}
+.sources summary::-webkit-details-marker {
+  display: none;
+}
+.sources h2 {
+  font: 700 14px/20px var(--font-mono);
+}
+.sources summary span {
+  color: var(--color-accent);
+  font-size: 18px;
+  transition: rotate 0.3s var(--ease-soft);
+}
+.sources[open] summary span {
+  rotate: 90deg;
+}
+.sources > p {
+  padding: 0 20px 14px;
+  color: var(--color-muted);
+}
+.sources ul {
+  list-style: none;
+}
+.sources li {
+  padding: 14px 20px;
+  border-top: 1px solid var(--color-line);
+  overflow-wrap: anywhere;
+}
+.sources b {
+  display: block;
+  color: var(--color-muted);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.sources a {
+  color: var(--color-accent-ink);
+  font-weight: 700;
+  text-decoration: underline;
+}

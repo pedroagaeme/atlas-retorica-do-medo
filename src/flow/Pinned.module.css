@@ -1,0 +1,8 @@
+.outer {
+  width: 100%;
+  flex-shrink: 0;
+}
+.inner {
+  position: sticky;
+  top: calc(var(--top, 0) * var(--vh));
+}

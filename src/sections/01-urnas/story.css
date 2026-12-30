@@ -1,0 +1,265 @@
+/*
+ * Choreography of the Section 1 widgets, from “01 · Notícias (rolagem)” in Figma.
+ * Each widget is a [data-anim='reveal'] block; its parts play once it gets data-in.
+ * Layers are addressed by data-layer, the slug of the Figma layer name.
+ */
+
+/* Both months are drawn on top of each other; the resting state is February 2024. */
+[data-layer='mes-janela'] > :first-child:not(:last-child),
+[data-layer='mes-outubro-2026'],
+[data-layer='legenda-out-2026'],
+[data-layer='topo'] > :last-child > :first-child:not(:last-child) {
+  opacity: 0;
+}
+
+/* Route: the line draws in 1.8 s and the stops light up as it passes */
+.motion [data-in] [data-layer='rota'] path {
+  stroke-dasharray: 1;
+  animation: s1-draw 1.8s var(--ease-soft) 0.5s both;
+}
+@keyframes s1-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.motion [data-in] :is([data-layer^='ponto-'], [data-layer^='rotulo-']) {
+  animation: s1-up 0.35s ease-out var(--at, 0.4s) both;
+}
+.motion :is([data-layer='ponto-argentina'], [data-layer='rotulo-argentina']) {
+  --at: 1.05s;
+}
+.motion :is([data-layer='ponto-equador'], [data-layer='rotulo-equador']) {
+  --at: 1.55s;
+}
+.motion :is([data-layer='ponto-miami'], [data-layer='rotulo-miami']) {
+  --at: 2.15s;
+}
+@keyframes s1-up {
+  from {
+    opacity: 0;
+    translate: 0 var(--dy, 6px);
+  }
+}
+
+/* Letter: version 1 is struck out and version 3 typed in below it */
+.motion [data-in] [data-layer='topo'] > :last-child > :first-child:not(:last-child) {
+  animation: s1-version-out 0.45s var(--ease-soft) 1.1s backwards;
+}
+.motion [data-in] [data-layer='topo'] > :last-child > :last-child:not(:first-child) {
+  animation: s1-version-in 0.45s var(--ease-soft) 1.1s both;
+}
+@keyframes s1-version-out {
+  /* drawn 14px up, its leaving position */
+  from {
+    opacity: 1;
+    translate: 0 14px;
+  }
+  to {
+    opacity: 0;
+    translate: 0 0;
+  }
+}
+@keyframes s1-version-in {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+}
+.motion [data-in] [data-layer^='risco-linha'] {
+  animation: s1-wipe 0.45s var(--ease-bar) 1.2s both;
+}
+.motion [data-in] [data-layer='risco-linha-2'] {
+  animation-duration: 0.25s;
+  animation-delay: 1.6s;
+}
+@keyframes s1-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+.motion [data-in] [data-layer='citacao-edicao-ao-vivo'] {
+  animation: s1-open 0.35s var(--ease-soft) 1.95s both;
+}
+@keyframes s1-open {
+  from {
+    height: 60px;
+  }
+}
+.motion [data-in] [data-layer='digitacao'] {
+  animation: s1-wipe 0.6s steps(19) 2.3s both;
+}
+.motion [data-in] [data-layer='cursor'] {
+  animation: s1-blink 0.8s steps(1) 2.9s 4 both;
+}
+@keyframes s1-blink {
+  0% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+[data-layer='cursor'] {
+  opacity: 0;
+}
+
+/* Calendar: the marker travels back from Oct 2026 to Feb 2024 and the month turns with it */
+.motion [data-in] [data-layer='rastro'] {
+  animation: s1-trail 1.6s var(--ease-soft) 0.8s both;
+}
+@keyframes s1-trail {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+.motion [data-in] [data-layer='marcador'] {
+  animation: s1-travel 1.6s var(--ease-soft) 0.8s both;
+}
+@keyframes s1-travel {
+  from {
+    translate: var(--trip, 293px) 0;
+  }
+}
+.motion [data-in] [data-layer='mes-janela'] > :first-child:not(:last-child) {
+  animation: s1-month-title-out 0.45s var(--ease-soft) 1.9s backwards;
+}
+.motion [data-in] [data-layer='mes-janela'] > :last-child:not(:first-child) {
+  --dy: -12px;
+  animation: s1-up 0.45s var(--ease-soft) 1.9s both;
+}
+.motion [data-in] [data-layer='legenda-out-2026'] {
+  --dy: 8px;
+  animation: s1-leave-y 0.45s var(--ease-soft) 2s backwards;
+}
+.motion [data-in] [data-layer='legenda-fev-2024'] {
+  --dy: 8px;
+  animation: s1-up 0.45s var(--ease-soft) 2.1s both;
+}
+/* drawn 12px up, its leaving position */
+@keyframes s1-month-title-out {
+  from {
+    opacity: 1;
+    translate: 0 12px;
+  }
+  to {
+    opacity: 0;
+    translate: 0 0;
+  }
+}
+@keyframes s1-leave-y {
+  from {
+    opacity: 1;
+    translate: 0 0;
+  }
+  to {
+    opacity: 0;
+    translate: 0 var(--dy);
+  }
+}
+.motion [data-in] [data-layer='mes-outubro-2026'] {
+  animation: s1-month-out 0.45s var(--ease-soft) 1.9s backwards;
+}
+.motion [data-in] [data-layer='mes-fevereiro-2024'] {
+  animation: s1-month-in 0.45s var(--ease-soft) 1.9s both;
+}
+/* October is drawn 28px to the right, its leaving position */
+@keyframes s1-month-out {
+  from {
+    opacity: 1;
+    translate: -28px 0;
+  }
+  to {
+    opacity: 0;
+    translate: 0 0;
+  }
+}
+@keyframes s1-month-in {
+  from {
+    opacity: 0;
+    translate: -28px 0;
+  }
+}
+
+/* Comparison: the two columns come in from the sides, then what they share */
+.motion [data-in] [data-layer='coluna-2024'] {
+  animation: s1-side 0.5s var(--ease-soft) 0.4s both;
+}
+.motion [data-in] [data-layer='coluna-2026'] {
+  --dx: 12px;
+  animation: s1-side 0.5s var(--ease-soft) 0.55s both;
+}
+@keyframes s1-side {
+  from {
+    opacity: 0;
+    translate: var(--dx, -12px) 0;
+  }
+}
+.motion [data-in] [data-layer='em-comum'] {
+  --dy: 12px;
+  animation: s1-up 0.5s var(--ease-soft) 1s both;
+}
+
+/* Interview: the bar grows while the quote comes in line by line */
+.motion [data-in][data-layer='entrevistada'] [data-layer='barra'] {
+  animation: s1-bar 2.2s var(--ease-soft) 0.3s both;
+}
+@keyframes s1-bar {
+  from {
+    clip-path: inset(0 0 93% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+.motion [data-in] [data-layer='trecho-linhas'] > * {
+  --dy: -6px;
+  animation: s1-up 0.4s ease-out calc(0.35s + var(--n, 0) * 0.18s) both;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(2) {
+  --n: 1;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(3) {
+  --n: 2;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(4) {
+  --n: 3;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(5) {
+  --n: 4;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(6) {
+  --n: 5;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(7) {
+  --n: 6;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(8) {
+  --n: 7;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(9) {
+  --n: 8;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(10) {
+  --n: 9;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(11) {
+  --n: 10;
+}
+.motion [data-layer='trecho-linhas'] > :nth-child(12) {
+  --n: 11;
+}
+
+/* The letter and the calendar run on the scroll (flow/Pinned): until they are through, their animations are placed by hand */
+.motion [data-held] * {
+  animation-play-state: paused !important;
+}

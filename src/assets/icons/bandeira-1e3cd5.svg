@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Bandeira">
+<g clip-path="url(#clip0_0_14)">
+<rect id="Rectangle" width="24" height="5.53333" fill="#74ACDF"/>
+<rect id="Rectangle_2" y="5.33333" width="24" height="5.53333" fill="white"/>
+<rect id="Rectangle_3" y="10.6667" width="24" height="5.53333" fill="#74ACDF"/>
+<circle id="Ellipse" cx="12" cy="8" r="2" fill="#F6B40E"/>
+</g>
+<rect x="0.5" y="0.5" width="23" height="15" rx="1.5" stroke="#D6D3D1"/>
+</g>
+<defs>
+<clipPath id="clip0_0_14">
+<rect width="24" height="16" rx="2" fill="white"/>
+</clipPath>
+</defs>
+</svg>
